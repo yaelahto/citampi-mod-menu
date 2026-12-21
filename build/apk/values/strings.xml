@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Citampi Mod Menu</string>
+
+    <string-array name="time_speeds">
+        <item>1x (Normal)</item>
+        <item>2x (Fast)</item>
+        <item>5x (Very Fast)</item>
+        <item>10x (Blazing)</item>
+        <item>50x (Insane)</item>
+    </string-array>
+</resources>
